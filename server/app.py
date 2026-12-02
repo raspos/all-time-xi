@@ -1930,7 +1930,7 @@ EMBEDDED_INDEX_HTML = """<!DOCTYPE html>
 
         <!-- Copyright & Ad Notice -->
         <div class="pt-1 text-[11px] text-slate-400 font-medium">
-          © 2026 <a href="https://raspos.github.io/databrew/" target="_blank" rel="noopener noreferrer" class="text-blue-400 hover:text-blue-300 font-semibold underline underline-offset-2">databrew</a> · 이 사이트에는 추후 광고가 게재될 수 있습니다. <span class="ml-1.5 px-1.5 py-0.5 rounded bg-slate-900 border border-slate-800 text-[10px] text-emerald-400 font-mono">v2.5</span>
+          © 2026 <a href="https://databrew.co.kr/" target="_blank" rel="noopener noreferrer" class="text-blue-400 hover:text-blue-300 font-semibold underline underline-offset-2">databrew</a> · 이 사이트에는 추후 광고가 게재될 수 있습니다. <span class="ml-1.5 px-1.5 py-0.5 rounded bg-slate-900 border border-slate-800 text-[10px] text-emerald-400 font-mono">v2.5</span>
         </div>
       </div>
       <div class="flex items-center gap-3 self-end sm:self-center">
